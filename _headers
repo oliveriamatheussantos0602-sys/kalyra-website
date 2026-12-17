@@ -1,0 +1,18 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://cdn.discordapp.com; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self' https://discord.com
+
+/styles.css
+  Cache-Control: public, max-age=3600
+/config.js
+  Cache-Control: no-cache
+
+/dashboard/*
+  Cache-Control: no-cache
+  X-Robots-Tag: noindex
+
+/main.js
+  Cache-Control: no-cache

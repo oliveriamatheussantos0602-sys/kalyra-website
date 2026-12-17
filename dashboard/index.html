@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Dashboard — KALYRA</title>
+  <meta name="theme-color" content="#0a0b0f" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="logo"><span class="logo-mark">K</span><span class="logo-text">KALYRA</span></a>
+      <div class="header-actions" id="user-box" hidden>
+        <span class="user-chip"><img id="user-avatar" alt="" width="24" height="24" hidden /><span id="user-name"></span></span>
+        <button class="btn btn-ghost" id="logout" type="button">Log out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container dash" id="main">
+    <div id="notice" class="notice" role="status" hidden></div>
+
+    <section id="view-loading"><p class="muted">Connecting to KALYRA…</p></section>
+
+    <section id="view-login" hidden>
+      <h1>Dashboard</h1>
+      <p class="section-lead">Log in with Discord to manage the servers where you have the <strong>Manage Server</strong> permission. Access is verified on the server.</p>
+      <a class="btn btn-primary btn-lg" href="/auth/discord">Log in with Discord</a>
+    </section>
+
+    <section id="view-guilds" hidden>
+      <h1>Your servers</h1>
+      <p class="section-lead" id="guilds-lead"></p>
+      <div class="grid-4" id="guild-list"></div>
+      <p class="note" id="guilds-empty" hidden>
+        KALYRA isn't installed in any server you manage yet.
+        <a href="/#" data-invite>Add it to a server</a>, then refresh this page.
+      </p>
+    </section>
+
+    <section id="view-guild" hidden>
+      <button class="btn btn-ghost" id="back" type="button">← All servers</button>
+      <h1 id="guild-title"></h1>
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="grid-2" id="guild-cards"></div>
+    </section>
+  </main>
+
+  <script src="/config.js"></script>
+  <script src="/main.js"></script>
+  <script src="/dashboard/dashboard.js"></script>
+</body>
+</html>

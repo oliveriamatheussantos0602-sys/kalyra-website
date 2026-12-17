@@ -1,0 +1,4 @@
+# Cloudflare Pages — clean URLs
+/terms      /terms/index.html      200
+/privacy    /privacy/index.html    200
+/dashboard  /dashboard/index.html  200

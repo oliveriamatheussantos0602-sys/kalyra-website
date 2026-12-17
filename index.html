@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KALYRA — YOUR SERVER. YOUR UNIVERSE. Premium modular Discord platform for communities." />
+  <title>KALYRA — YOUR SERVER. YOUR UNIVERSE.</title>
+  <meta name="theme-color" content="#0a0b0f" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KALYRA — YOUR SERVER. YOUR UNIVERSE." />
+  <meta property="og:description" content="Moderation, tickets, economy, automation and structured server management — one coherent Discord platform." />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro-inner"><img src="/assets/logo.svg" alt="" width="88" height="88" /><p>KALYRA</p></div>
+    <button class="btn btn-ghost intro-skip" id="intro-skip" type="button">Skip</button>
+  </div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="logo">
+        <span class="logo-mark">K</span>
+        <span class="logo-text">KALYRA</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+      <nav class="nav" id="site-nav">
+        <a href="#features">Features</a>
+        <a href="#architect">Architect</a>
+        <a href="#modules">Modules</a>
+        <a href="/terms">Terms</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost" href="/dashboard/">Dashboard</a>
+        <a class="btn btn-primary" id="add-discord" data-invite href="#">Add to Discord</a>
+      </div>
+        <p class="stat-strip" id="stat-strip" hidden></p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Premium Discord Platform</p>
+        <h1>YOUR SERVER.<br /><span class="gradient">YOUR UNIVERSE.</span></h1>
+        <p class="hero-lead">
+          KALYRA helps communities manage servers, protect members, organize workflows,
+          automate tasks, and organize server structures with controlled tools — as one coherent platform.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" id="add-discord-hero" data-invite href="#">Add to Discord</a>
+          <a class="btn btn-ghost btn-lg" href="#features">Discover Features</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro container">
+      <h2>One platform. Complete control.</h2>
+      <p>
+        Moderation, tickets, economy, progression, automation, and rule-based server design
+        share the same foundation: persistent data, server-side permissions, and real Discord API behavior.
+      </p>
+    </section>
+
+    <section id="features" class="systems">
+      <div class="container">
+        <h2 class="section-title">Platform systems</h2>
+        <div class="grid-4">
+          <article class="card">
+            <h3>Protect</h3>
+            <p>Moderation actions, hierarchy-aware enforcement, warnings, permission monitoring, and read-only server security audits.</p>
+          </article>
+          <article class="card">
+            <h3>Organize</h3>
+            <p>Configurable ticket platform, categories, staff roles, and structured support workflows.</p>
+          </article>
+          <article class="card">
+            <h3>Connect</h3>
+            <p>Profiles, XP, economy, community tools — progression that stays scoped to each server.</p>
+          </article>
+          <article class="card">
+            <h3>Automate</h3>
+            <p>Rule-based automation with configured triggers, conditions, and permission checks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="modules" class="modules">
+      <div class="container">
+        <h2 class="section-title">Modules</h2>
+        <ul class="module-list">
+          <li><strong>Moderation & Security</strong> — ban, kick, timeout, warn, audit logs, anti-abuse policies</li>
+          <li><strong>Tickets</strong> — multi-category support system with Components V2 panels and transcripts</li>
+          <li><strong>Economy & RPG</strong> — wallets, daily rewards, inventory, and extensible game systems</li>
+          <li><strong>Social</strong> — XP, levels, profiles, leaderboards</li>
+          <li><strong>Automation</strong> — triggers, conditions, and authorized action sequences</li>
+          <li><strong>KALYRA Architect</strong> — deterministic server structure templates, targeted edits, previews, and confirmed execution</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="architect" class="architect">
+      <div class="container">
+        <h2 class="section-title">KALYRA Architect</h2>
+        <p class="section-lead">
+          Not a chat window. Architect inspects live server data, produces a structured plan,
+          shows a preview, and executes only after explicit confirmation.
+        </p>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Mode A — Create</h3>
+            <p>Choose a structure template and optional sections. Architect checks the current server and previews the categories, channels, and roles it will add.</p>
+          </article>
+          <article class="card">
+            <h3>Mode B — Edit</h3>
+            <p>Request a supported, explicit change. Architect resolves the target, checks the destination, previews the impact, and applies only the approved plan version.</p>
+          </article>
+        </div>
+        <ol class="workflow">
+          <li>Request</li>
+          <li>Analysis</li>
+          <li>Planning</li>
+          <li>Preview</li>
+          <li>Decision</li>
+          <li>Execution</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="dashboard" class="dashboard-cta">
+      <div class="container">
+        <h2>Dashboard</h2>
+        <p>Review analytics, run read-only security checks, compare backups, inspect moderation and ticket history, and review Architect plans through Discord OAuth2.</p>
+        <a class="btn btn-primary" href="/dashboard/">Open Dashboard</a>
+        <p class="note">Requires Discord login. Guild access is verified server-side.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">K</span>
+        <span>KALYRA</span>
+        <span class="muted">YOUR SERVER. YOUR UNIVERSE.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="#" data-config-link="docsUrl">Documentation</a>
+        <a href="#" data-config-link="supportUrl">Support</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 KALYRA. All rights reserved.
+        <span class="status-pill" id="api-status" data-state="checking"><span class="dot"></span><span class="status-text">Checking…</span></span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/config.js"></script>
+  <script src="/main.js"></script>
+</body>
+</html>

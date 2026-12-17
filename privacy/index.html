@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — KALYRA</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="logo">
+        <span class="logo-mark">K</span>
+        <span class="logo-text">KALYRA</span>
+      </a>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/terms">Terms</a>
+        <a href="/dashboard/">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container legal">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: December 2026</p>
+
+    <h2>1. Overview</h2>
+    <p>
+      This Privacy Policy describes how KALYRA collects, uses, and stores data when you use the bot,
+      dashboard, or website.
+    </p>
+
+    <h2>2. Data We Collect</h2>
+    <ul>
+      <li><strong>Discord identifiers</strong> — user IDs, guild IDs, channel IDs, role IDs necessary for bot operation.</li>
+      <li><strong>Server configuration</strong> — module settings, ticket panels, economy settings, automation rules.</li>
+      <li><strong>Moderation records</strong> — warnings, bans, kicks, timeouts, and related audit metadata.</li>
+      <li><strong>Ticket data</strong> — ticket metadata, participants, activity history; message content only when generating authorized transcripts.</li>
+      <li><strong>Economy &amp; progression</strong> — balances, transactions, XP, and profile data scoped per server.</li>
+      <li><strong>Architect and backups</strong> — server IDs, channel and role metadata, requested changes, previews, execution results, and structural snapshots used to plan or recover server configuration changes.</li>
+      <li><strong>Security audit metadata</strong> — current role IDs and permission bitfields, channel IDs and types, KALYRA bot role membership and permissions, security settings, and backup recency. These details are processed to generate a read-only report; the dashboard report is briefly cached in memory and is not stored as a full audit result. The review does not read or store message content.</li>
+      <li><strong>OAuth session data</strong> — when you log into the dashboard via Discord OAuth2 we read your Discord ID, username, avatar and the list of servers you manage. The access token is used once and discarded; a signed, HttpOnly session cookie (7 days) keeps you logged in until you log out.</li>
+    </ul>
+
+    <h2>3. How We Use Data</h2>
+    <ul>
+      <li>To provide and improve bot and dashboard features.</li>
+      <li>To enforce permissions and server isolation.</li>
+      <li>To generate audit logs and support transcripts for authorized staff.</li>
+      <li>To run read-only server health and security checks, identify risky permissions, and report configuration gaps.</li>
+      <li>To provide server structure management, automation, moderation, tickets, and other enabled bot features.</li>
+    </ul>
+
+    <h2>4. Data Sharing</h2>
+    <p>
+      We do not sell personal data. Data may be processed by infrastructure providers (hosting, database)
+      solely to operate the service. Discord receives API calls as required by the platform.
+    </p>
+
+    <h2>5. Retention</h2>
+    <p>
+      Configuration and operational records are retained while the bot remains in the server or as needed
+      for the feature. Server owners may request deletion of guild-scoped data through support channels.
+    </p>
+
+    <h2>6. Security</h2>
+    <p>
+      Access is controlled by Discord authentication and server-side authorization checks.
+      Secrets are stored in environment configuration, not in source code.
+    </p>
+
+    <h2>7. Your Rights</h2>
+    <p>
+      Depending on your jurisdiction, you may have rights to access, correct, or delete personal data.
+      Contact support with your Discord user ID and the relevant server ID to submit a request.
+    </p>
+
+    <h2>8. Children</h2>
+    <p>
+      KALYRA is intended for use in Discord communities that already comply with Discord’s age requirements.
+      We do not knowingly collect data from children under 13.
+    </p>
+
+    <h2>9. Changes</h2>
+    <p>We may update this policy. Material changes will be reflected by updating the date above.</p>
+
+    <h2>10. Contact</h2>
+    <p>Privacy requests can be directed to the project maintainers through official support channels.</p>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 KALYRA</p>
+    </div>
+  </footer>
+</body>
+</html>
