@@ -3,168 +3,152 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="KALYRA — YOUR SERVER. YOUR UNIVERSE. Premium modular Discord platform for communities." />
-  <title>KALYRA — YOUR SERVER. YOUR UNIVERSE.</title>
-  <meta name="theme-color" content="#0a0b0f" />
+  <meta name="description" content="KALYRA is the platform for Discord communities: moderation, tickets, economy, automation and server architecture with one permission model and one audit trail." />
+  <title>KALYRA — The platform for Discord communities</title>
+  <meta name="theme-color" content="#0a0a0b" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="KALYRA — YOUR SERVER. YOUR UNIVERSE." />
+  <meta property="og:image" content="/assets/banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:title" content="KALYRA — The platform for Discord communities" />
   <meta property="og:description" content="Moderation, tickets, economy, automation and structured server management — one coherent Discord platform." />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <svg width="0" height="0" hidden aria-hidden="true"><defs>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/></symbol>
+<symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 7h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4z"/></symbol>
+<symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 12h6M12 9v6"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
+<symbol id="i-archive" viewBox="0 0 24 24"><path d="M3 5h18v4H3zM5 9v10h14V9M10 13h4"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M16 5a3 3 0 0 1 0 6M18 14c2 1 3 3 3 6"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-7"/></symbol>
+</defs></svg>
   <div class="intro" id="intro" aria-hidden="true">
-    <div class="intro-inner"><img src="/assets/logo.svg" alt="" width="88" height="88" /><p>KALYRA</p></div>
-    <button class="btn btn-ghost intro-skip" id="intro-skip" type="button">Skip</button>
+    <div class="intro-stage">
+      <svg class="intro-orbit" viewBox="0 0 200 200" fill="none">
+        <circle cx="100" cy="100" r="96" /><circle cx="100" cy="100" r="72" /><circle cx="100" cy="100" r="48" />
+      </svg>
+      <div class="intro-mark">K</div>
+    </div>
+    <p class="intro-name">KALYRA</p>
+    <p class="intro-line">Your server. Your universe.</p>
+    <div class="intro-bar"><span></span></div>
+    <button class="intro-skip" id="intro-skip" type="button">Skip</button>
   </div>
-  <div class="noise" aria-hidden="true"></div>
 
   <header class="header">
     <div class="container header-inner">
-      <a href="/" class="logo">
-        <span class="logo-mark">K</span>
-        <span class="logo-text">KALYRA</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
-      <nav class="nav" id="site-nav">
-        <a href="#features">Features</a>
+      <a href="/" class="logo"><span class="logo-mark">K</span><span class="logo-text">KALYRA</span></a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <div class="nav-item"><a class="nav-trigger" href="#bento" aria-haspopup="true">Product</a><div class="mega"><a href="#bento"><svg class="ico " aria-hidden="true"><use href="#i-shield"/></svg><span><b>Moderation</b><small>Ban, kick, timeout, warn and audit logs</small></span></a><a href="#bento"><svg class="ico " aria-hidden="true"><use href="#i-ticket"/></svg><span><b>Tickets</b><small>Multi-category support with transcripts</small></span></a><a href="#bento"><svg class="ico " aria-hidden="true"><use href="#i-coin"/></svg><span><b>Economy & RPG</b><small>Wallets, rewards, inventory</small></span></a><a href="#bento"><svg class="ico " aria-hidden="true"><use href="#i-bolt"/></svg><span><b>Automation</b><small>Triggers, conditions, actions</small></span></a><a href="#architect"><svg class="ico " aria-hidden="true"><use href="#i-layers"/></svg><span><b>Architect</b><small>Plan, preview, confirm</small></span></a><a href="#console"><svg class="ico " aria-hidden="true"><use href="#i-chart"/></svg><span><b>Dashboard</b><small>Analytics and read-only audits</small></span></a></div></div>
         <a href="#architect">Architect</a>
-        <a href="#modules">Modules</a>
-        <a href="/terms">Terms</a>
-        <a href="/privacy">Privacy</a>
+        <a href="#console">Dashboard</a>
+        <a href="#trust">Security</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-mobile-cta btn btn-ghost" href="/dashboard/">Open dashboard</a>
       </nav>
       <div class="header-actions">
-        <a class="btn btn-ghost" href="/dashboard/">Dashboard</a>
-        <a class="btn btn-primary" id="add-discord" data-invite href="#">Add to Discord</a>
-      </div>
         <p class="stat-strip" id="stat-strip" hidden></p>
+        <a class="btn btn-ghost to-dashboard" href="/dashboard/">Dashboard</a>
+        <a class="btn btn-primary" id="add-discord" data-invite href="#" aria-label="Add to Discord"><span class="label-full">Add to Discord</span><span class="label-short">Add</span></a>
+        <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+      </div>
     </div>
   </header>
-
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <p class="eyebrow">Premium Discord Platform</p>
-        <h1>YOUR SERVER.<br /><span class="gradient">YOUR UNIVERSE.</span></h1>
-        <p class="hero-lead">
-          KALYRA helps communities manage servers, protect members, organize workflows,
-          automate tasks, and organize server structures with controlled tools — as one coherent platform.
-        </p>
-        <div class="hero-cta">
+    <section class="v-hero" id="top">
+      <div class="v-glow" aria-hidden="true"></div>
+      <div class="container v-hero-in">
+        <a class="pill-link" href="#architect"><span class="pill-new">New</span>Architect plans, previews and confirmed execution <svg class="ico " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <h1>The platform for Discord communities.</h1>
+        <p class="v-sub">Moderation, tickets, economy, automation and server architecture. One permission model, one dashboard, one audit trail for your whole team.</p>
+        <div class="hero-cta center">
           <a class="btn btn-primary btn-lg" id="add-discord-hero" data-invite href="#">Add to Discord</a>
-          <a class="btn btn-ghost btn-lg" href="#features">Discover Features</a>
+          <a class="btn btn-ghost btn-lg" href="/dashboard/">Open dashboard</a>
+        </div>
+        <p class="v-note">Asks only for the permissions it needs. Never Administrator.</p>
+      </div>
+      <div class="container">
+        <div class="app" aria-hidden="true">
+          <div class="app-bar"><i></i><i></i><i></i><span>Nova Guild · Overview</span><em>Illustrative interface</em></div>
+          <div class="app-body">
+            <div class="app-side"><b class="on"></b><b></b><b></b><b></b><b></b><b></b></div>
+            <div class="app-main">
+              <div class="kpis"><div class="kpi"><small>Open tickets</small><b>7</b></div><div class="kpi"><small>Active warnings</small><b>31</b></div><div class="kpi"><small>XP-tracked</small><b>2,214</b></div><div class="kpi"><small>Raid shield</small><b>On</b></div></div>
+              <div class="app-grid">
+                <div class="chart"><small>Activity, last 7 days</small>
+                  <svg viewBox="0 0 400 120" preserveAspectRatio="none"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a9a9e" stop-opacity=".45"/><stop offset="1" stop-color="#9a9a9e" stop-opacity="0"/></linearGradient></defs>
+                  <path d="M0 90 C40 80 60 50 100 58 S160 96 200 66 260 20 300 34 360 52 400 22 V120 H0Z" fill="url(#g1)"/>
+                  <path class="line" d="M0 90 C40 80 60 50 100 58 S160 96 200 66 260 20 300 34 360 52 400 22" fill="none" stroke="#d8d8da" stroke-width="2"/></svg></div>
+                <div class="feed"><small>Live feed</small><ul id="feed"></ul></div>
+              </div>
+            </div>
+          </div>
+          <div class="float f1"><svg class="ico " aria-hidden="true"><use href="#i-shield"/></svg><span><b>Raid shield engaged</b><small>14 joins in 30s held back</small></span></div>
+          <div class="float f2"><svg class="ico " aria-hidden="true"><use href="#i-ticket"/></svg><span><b>Ticket #0043 claimed</b><small>Billing · Staff</small></span></div>
+          <div class="float f3"><svg class="ico " aria-hidden="true"><use href="#i-layers"/></svg><span><b>Plan ready</b><small>16 operations to confirm</small></span></div>
         </div>
       </div>
     </section>
-
-    <section class="intro container">
-      <h2>One platform. Complete control.</h2>
-      <p>
-        Moderation, tickets, economy, progression, automation, and rule-based server design
-        share the same foundation: persistent data, server-side permissions, and real Discord API behavior.
-      </p>
-    </section>
-
-    <section id="features" class="systems">
-      <div class="container">
-        <h2 class="section-title">Platform systems</h2>
-        <div class="grid-4">
-          <article class="card">
-            <h3>Protect</h3>
-            <p>Moderation actions, hierarchy-aware enforcement, warnings, permission monitoring, and read-only server security audits.</p>
-          </article>
-          <article class="card">
-            <h3>Organize</h3>
-            <p>Configurable ticket platform, categories, staff roles, and structured support workflows.</p>
-          </article>
-          <article class="card">
-            <h3>Connect</h3>
-            <p>Profiles, XP, economy, community tools — progression that stays scoped to each server.</p>
-          </article>
-          <article class="card">
-            <h3>Automate</h3>
-            <p>Rule-based automation with configured triggers, conditions, and permission checks.</p>
-          </article>
-        </div>
+    <section class="facts"><div class="container facts-in">
+      <div class="fact"><b data-count="10">10</b><span>modules, each switchable per server</span></div>
+      <div class="fact"><b data-count="9">9</b><span>dashboard sections for your team</span></div>
+      <div class="fact"><b data-count="6">6</b><span>steps from request to execution</span></div>
+      <div class="fact" id="fact-guilds" hidden><b id="sig-guilds">0</b><span>servers running KALYRA</span></div>
+      <div class="fact"><b><span class="status-pill" id="sig-status" data-state="checking"><span class="dot"></span><span class="status-text">Checking…</span></span></b><span>platform status</span></div>
+    </div></section>
+    <section class="v-sec" id="bento"><div class="container">
+      <div class="v-head"><p class="kicker">Platform</p><h2>Everything a serious community runs on.</h2><p>Six modules on the same permission model and the same persistent data layer. Visible, editable, scoped to your server.</p></div>
+      <div class="bento"><article class="bcard b-wide"><div class="bhead"><svg class="ico " aria-hidden="true"><use href="#i-shield"/></svg><h3>Moderation & Security</h3></div><p>Hierarchy-aware enforcement, warnings, permission monitoring and read-only security audits.</p><div class="bui" aria-hidden="true"><ul class="mini"><li><em class="chip">timeout</em>Spam in #general<span>2m</span></li><li><em class="chip">warn</em>Invite link<span>9m</span></li><li><em class="chip on">ban</em>Raid account<span>14m</span></li></ul><div class="tags"><i>Anti-raid</i><i>Anti-spam</i><i>Link filter</i><i>Permission watch</i></div></div></article><article class="bcard "><div class="bhead"><svg class="ico " aria-hidden="true"><use href="#i-ticket"/></svg><h3>Tickets</h3></div><p>Configurable categories, staff roles, Components V2 panels and transcripts.</p><div class="bui" aria-hidden="true"><ul class="mini"><li><em class="chip">open</em>#billing-0042<span>Billing</span></li><li><em class="chip on">claimed</em>#report-0041<span>Report</span></li><li><em class="chip">closed</em>#help-0040<span>Help</span></li></ul></div></article><article class="bcard "><div class="bhead"><svg class="ico " aria-hidden="true"><use href="#i-coin"/></svg><h3>Economy & RPG</h3></div><p>Wallets, daily rewards, inventory and extensible game systems.</p><div class="bui" aria-hidden="true"><div class="wallet"><small>Wallet</small><b>1,240</b><div class="meter"><span class="w60"></span></div><small>Daily reward ready</small></div></div></article><article class="bcard "><div class="bhead"><svg class="ico " aria-hidden="true"><use href="#i-users"/></svg><h3>Social</h3></div><p>XP, levels, profiles and leaderboards scoped to each server.</p><div class="bui" aria-hidden="true"><div class="wallet"><small>Level 42</small><b>18,240 XP</b><div class="meter"><span class="w85"></span></div><small>Next level in 760 XP</small></div></div></article><article class="bcard "><div class="bhead"><svg class="ico " aria-hidden="true"><use href="#i-archive"/></svg><h3>Backups & Audit</h3></div><p>Compare any two backups. Restore stays owner-only in Discord.</p><div class="bui" aria-hidden="true"><ul class="mini diff"><li><b>+</b>2 roles added</li><li><b>−</b>1 channel removed</li><li><b>~</b>1 permission changed</li></ul></div></article><article class="bcard b-full"><div class="bhead"><svg class="ico " aria-hidden="true"><use href="#i-bolt"/></svg><h3>Automation</h3></div><p>Rule-based actions with configured triggers, conditions and permission checks.</p><div class="bui" aria-hidden="true"><div class="flow-mini"><span>Member joins</span><svg class="ico " aria-hidden="true"><use href="#i-arrow"/></svg><span>Account is new</span><svg class="ico " aria-hidden="true"><use href="#i-arrow"/></svg><span class="on">Assign role</span></div></div></article></div></div></section>
+    <section class="v-sec alt" id="architect"><div class="container arch">
+      <div class="v-head left"><p class="kicker">Architect</p><h2>Plan. Preview. Confirm.</h2><p>Not a chat window. Architect inspects live server data, builds a structured plan and applies it only after you confirm. Try it.</p>
+        <fieldset class="picker"><legend>Template</legend>
+          <label><input type="radio" name="tpl" value="community" checked /><span><b>Community</b><small>General, events and voice</small></span></label>
+          <label><input type="radio" name="tpl" value="gaming" /><span><b>Gaming clan</b><small>Recruitment, squads and voice</small></span></label>
+          <label><input type="radio" name="tpl" value="store" /><span><b>Store</b><small>Catalog, orders and support</small></span></label>
+        </fieldset>
+        <label class="opt"><input type="checkbox" id="opt-support" checked /> Include support area with tickets</label>
+        <ol class="workflow"><li>Request</li><li>Analysis</li><li>Planning</li><li>Preview</li><li>Decision</li><li>Execution</li></ol>
+        <p class="v-note demo-note">Interactive demo only. It does not connect to or change a Discord server.</p>
       </div>
-    </section>
-
-    <section id="modules" class="modules">
-      <div class="container">
-        <h2 class="section-title">Modules</h2>
-        <ul class="module-list">
-          <li><strong>Moderation & Security</strong> — ban, kick, timeout, warn, audit logs, anti-abuse policies</li>
-          <li><strong>Tickets</strong> — multi-category support system with Components V2 panels and transcripts</li>
-          <li><strong>Economy & RPG</strong> — wallets, daily rewards, inventory, and extensible game systems</li>
-          <li><strong>Social</strong> — XP, levels, profiles, leaderboards</li>
-          <li><strong>Automation</strong> — triggers, conditions, and authorized action sequences</li>
-          <li><strong>KALYRA Architect</strong> — deterministic server structure templates, targeted edits, previews, and confirmed execution</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="architect" class="architect">
-      <div class="container">
-        <h2 class="section-title">KALYRA Architect</h2>
-        <p class="section-lead">
-          Not a chat window. Architect inspects live server data, produces a structured plan,
-          shows a preview, and executes only after explicit confirmation.
-        </p>
-        <div class="grid-2">
-          <article class="card">
-            <h3>Mode A — Create</h3>
-            <p>Choose a structure template and optional sections. Architect checks the current server and previews the categories, channels, and roles it will add.</p>
-          </article>
-          <article class="card">
-            <h3>Mode B — Edit</h3>
-            <p>Request a supported, explicit change. Architect resolves the target, checks the destination, previews the impact, and applies only the approved plan version.</p>
-          </article>
-        </div>
-        <ol class="workflow">
-          <li>Request</li>
-          <li>Analysis</li>
-          <li>Planning</li>
-          <li>Preview</li>
-          <li>Decision</li>
-          <li>Execution</li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="dashboard" class="dashboard-cta">
-      <div class="container">
-        <h2>Dashboard</h2>
-        <p>Review analytics, run read-only security checks, compare backups, inspect moderation and ticket history, and review Architect plans through Discord OAuth2.</p>
-        <a class="btn btn-primary" href="/dashboard/">Open Dashboard</a>
-        <p class="note">Requires Discord login. Guild access is verified server-side.</p>
-      </div>
-    </section>
+      <div class="plan" id="plan" data-state="pending">
+        <div class="app-bar"><i></i><i></i><i></i><span>Architect plan</span><em id="plan-count"></em></div>
+        <ul class="plan-tree" id="plan-tree"></ul>
+        <p class="plan-state" id="plan-state" aria-live="polite"></p>
+        <div class="plan-actions"><button class="btn btn-primary" id="plan-confirm" type="button">Simulate plan</button><button class="btn btn-ghost" id="plan-cancel" type="button">Cancel</button></div>
+      </div></div></section>
+    <section class="v-sec" id="console"><div class="container">
+      <div class="v-head"><p class="kicker">Dashboard</p><h2>Operate with full visibility.</h2><p>Sign in with Discord and manage every server where you have Manage Server. Access is verified server-side.</p></div>
+      <div class="cons"><div class="ctabs" role="tablist" aria-label="Dashboard sections"><button class="ctab on" type="button" role="tab" aria-selected="true" data-tab="security"><b>Security</b><span>Critical, warning and informational findings with a recommendation for each. It never changes roles, channels or permissions.</span></button><button class="ctab" type="button" role="tab" aria-selected="false" data-tab="tickets"><b>Tickets</b><span>See state, category and creation time, and open the transcript of any conversation.</span></button><button class="ctab" type="button" role="tab" aria-selected="false" data-tab="analytics"><b>Analytics</b><span>Support, moderation, community, engagement and economy in a single view.</span></button><button class="ctab" type="button" role="tab" aria-selected="false" data-tab="architect"><b>Architect</b><span>Review every plan and the structure snapshot it was built from. Execution stays in Discord.</span></button></div>
+      <figure class="cframe"><div class="app-bar"><i></i><i></i><i></i><span>Dashboard</span><em>Sample data</em></div><div class="cimgs"><img class="cshot on" data-shot="security" src="/assets/dashboard/security.webp" alt="Dashboard Security section with sample data" width="1560" height="840" loading="lazy" decoding="async" /><img class="cshot" data-shot="tickets" src="/assets/dashboard/tickets.webp" alt="Dashboard Tickets section with sample data" width="1560" height="840" loading="lazy" decoding="async" /><img class="cshot" data-shot="analytics" src="/assets/dashboard/analytics.webp" alt="Dashboard Analytics section with sample data" width="1560" height="840" loading="lazy" decoding="async" /><img class="cshot" data-shot="architect" src="/assets/dashboard/architect.webp" alt="Dashboard Architect section with sample data" width="1560" height="840" loading="lazy" decoding="async" /></div></figure></div></div></section>
+    <section class="v-sec alt" id="trust"><div class="container">
+      <div class="v-head"><p class="kicker">Security</p><h2>Built to be trusted with your server.</h2><p>Controls that hold up when a community grows, not just when it launches.</p></div>
+      <div class="trust"><article class="tcard"><svg class="ico " aria-hidden="true"><use href="#i-lock"/></svg><h3>Server-side permissions</h3><p>Every request is checked on the server. The browser never decides who can do what.</p></article><article class="tcard"><svg class="ico " aria-hidden="true"><use href="#i-shield"/></svg><h3>Hierarchy-aware enforcement</h3><p>Moderation respects role hierarchy, so staff cannot act above their rank.</p></article><article class="tcard"><svg class="ico " aria-hidden="true"><use href="#i-eye"/></svg><h3>Read-only audits</h3><p>Security reviews inspect roles, channels and permissions without changing any of them.</p></article><article class="tcard"><svg class="ico " aria-hidden="true"><use href="#i-key"/></svg><h3>Least-privilege invite</h3><p>KALYRA asks for the minimum permissions it needs. It never requests Administrator.</p></article><article class="tcard"><svg class="ico " aria-hidden="true"><use href="#i-check"/></svg><h3>Confirmed execution</h3><p>Architect shows a preview and applies only the plan version you approved.</p></article><article class="tcard"><svg class="ico " aria-hidden="true"><use href="#i-archive"/></svg><h3>Backups you can compare</h3><p>Diff any two backups. Restore is owner-only, with preview and confirmation.</p></article></div></div></section>
+    <section class="v-sec" id="how"><div class="container">
+      <div class="v-head"><p class="kicker">How it works</p><h2>From invite to running in minutes.</h2></div>
+      <ol class="steps"><li><span>1</span><h3>Add KALYRA</h3><p>Invite it with the minimum permissions. It takes one click and no code.</p></li><li><span>2</span><h3>Choose your modules</h3><p>Turn on only what you need. Every module can be switched per server.</p></li><li><span>3</span><h3>Operate from the dashboard</h3><p>Review analytics, audits, tickets and Architect plans from one place.</p></li></ol></div></section>
+    <section class="v-sec alt" id="faq"><div class="container faq"><div class="v-head left"><p class="kicker">FAQ</p><h2>Questions, answered.</h2></div><div class="faq-list"><details><summary>Does KALYRA need Administrator?</summary><p>No. The invite requests only the permissions KALYRA needs to run its modules.</p></details><details><summary>Is Architect an AI chat?</summary><p>No. Architect works from deterministic structure templates and supported edits. It inspects your server, shows a preview and applies only what you confirm.</p></details><details><summary>Who can use the dashboard?</summary><p>Anyone who signs in with Discord and has Manage Server on a server where KALYRA is installed. Access is checked on the server.</p></details><details><summary>Can I undo an Architect plan?</summary><p>Create a backup before large changes. You can compare backups in the dashboard, and restoring is owner-only in Discord with a preview and confirmation.</p></details><details><summary>Is data shared between servers?</summary><p>No. Progression, economy and configuration are scoped to each server.</p></details><details><summary>Can I turn modules off?</summary><p>Yes. Every module can be enabled or disabled per server from the dashboard.</p></details></div></div></section>
+    <section class="v-cta" id="start"><div class="container"><div class="cta-box"><h2>Your server does not have to be hard to run.</h2><p>Add KALYRA in one click and open the dashboard when you are ready.</p>
+      <div class="hero-cta center"><a class="btn btn-primary btn-lg" data-invite href="#">Add to Discord</a><a class="btn btn-ghost btn-lg" href="/dashboard/">Open dashboard</a></div></div></div></section>
   </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="logo-mark">K</span>
-        <span>KALYRA</span>
-        <span class="muted">YOUR SERVER. YOUR UNIVERSE.</span>
-      </div>
-      <div class="footer-links">
-        <a href="#features">Features</a>
-        <a href="/terms">Terms of Service</a>
-        <a href="/privacy">Privacy Policy</a>
-        <a href="#" data-config-link="docsUrl">Documentation</a>
-        <a href="#" data-config-link="supportUrl">Support</a>
-      </div>
-      <p class="footer-copy">&copy; 2026 KALYRA. All rights reserved.
-        <span class="status-pill" id="api-status" data-state="checking"><span class="dot"></span><span class="status-text">Checking…</span></span>
-      </p>
-    </div>
-  </footer>
-
+  <footer class="footer v-footer"><div class="container">
+      <div class="fcols"><div class="fbrand"><div class="footer-brand"><span class="logo-mark">K</span><span>KALYRA</span></div><p>The platform for Discord communities.</p>
+        <span class="status-pill" id="api-status" data-state="checking"><span class="dot"></span><span class="status-text">Checking…</span></span></div>
+        <div><h4>Product</h4><a href="#bento">Moderation</a><a href="#bento">Tickets</a><a href="#bento">Economy</a><a href="#bento">Automation</a><a href="#architect">Architect</a></div>
+        <div><h4>Platform</h4><a href="/dashboard/">Dashboard</a><a href="#trust">Security</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div>
+        <div><h4>Legal</h4><a href="/terms">Terms of Service</a><a href="/privacy">Privacy Policy</a><a href="#" data-config-link="docsUrl">Documentation</a><a href="#" data-config-link="supportUrl">Support</a></div></div>
+      <p class="footer-copy">&copy; 2026 KALYRA. All rights reserved.</p></div></footer>
   <script src="/config.js"></script>
   <script src="/main.js"></script>
 </body>

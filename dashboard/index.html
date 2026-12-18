@@ -5,19 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex" />
   <title>Dashboard — KALYRA</title>
-  <meta name="theme-color" content="#0a0b0f" />
+  <meta name="theme-color" content="#0a0a0b" />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="header">
     <div class="container header-inner">
-      <a href="/" class="logo"><span class="logo-mark">K</span><span class="logo-text">KALYRA</span></a>
+      <a href="/" class="logo">
+        <span class="logo-mark">K</span>
+        <span class="logo-text">KALYRA</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Dashboard">
+        <a href="/">Home</a>
+        <a href="/terms">Terms</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
       <div class="header-actions" id="user-box" hidden>
-        <span class="user-chip"><img id="user-avatar" alt="" width="24" height="24" hidden /><span id="user-name"></span></span>
+        <span class="user-chip">
+          <img id="user-avatar" alt="" width="24" height="24" hidden />
+          <span id="user-name"></span>
+        </span>
         <button class="btn btn-ghost" id="logout" type="button">Log out</button>
       </div>
     </div>
@@ -29,8 +41,12 @@
     <section id="view-loading"><p class="muted">Connecting to KALYRA…</p></section>
 
     <section id="view-login" hidden>
+      <p class="eyebrow">Sign in</p>
       <h1>Dashboard</h1>
-      <p class="section-lead">Log in with Discord to manage the servers where you have the <strong>Manage Server</strong> permission. Access is verified on the server.</p>
+      <p class="section-lead">
+        Log in with Discord to manage the servers where you have the <strong>Manage Server</strong> permission.
+        Access is verified on the server.
+      </p>
       <a class="btn btn-primary btn-lg" href="/auth/discord">Log in with Discord</a>
     </section>
 
@@ -45,10 +61,19 @@
     </section>
 
     <section id="view-guild" hidden>
-      <button class="btn btn-ghost" id="back" type="button">← All servers</button>
-      <h1 id="guild-title"></h1>
-      <div class="tabs" id="tabs" role="tablist"></div>
-      <div class="grid-2" id="guild-cards"></div>
+      <div class="dash-layout">
+        <div class="side-backdrop" id="side-backdrop" hidden></div>
+        <aside class="dash-side" id="side" aria-label="Server sections">
+          <button class="btn btn-ghost" id="back" type="button">← All servers</button>
+          <div class="tabs" id="tabs" role="tablist" aria-orientation="vertical"></div>
+        </aside>
+        <div class="dash-content">
+          <button class="btn btn-ghost side-open" id="side-open" type="button" aria-controls="side" aria-expanded="false">Menu</button>
+          <h1 id="guild-title"></h1>
+          <p class="side-crumb" id="tab-title"></p>
+          <div class="grid-2" id="guild-cards"></div>
+        </div>
+      </div>
     </section>
   </main>
 

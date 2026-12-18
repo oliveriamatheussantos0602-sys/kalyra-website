@@ -4,24 +4,39 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — KALYRA</title>
+  <meta name="theme-color" content="#0a0a0b" />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="header">
     <div class="container header-inner">
       <a href="/" class="logo">
         <span class="logo-mark">K</span>
         <span class="logo-text">KALYRA</span>
       </a>
-      <nav class="nav">
+      <nav class="nav" id="site-nav">
         <a href="/">Home</a>
         <a href="/terms">Terms</a>
         <a href="/dashboard/">Dashboard</a>
       </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary" data-invite href="#" aria-label="Add to Discord">
+          <span class="label-full">Add to Discord</span>
+          <span class="label-short">Add</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
-  <main class="container legal">
+
+  <main class="container legal" id="main">
     <h1>Privacy Policy</h1>
     <p class="updated">Last updated: December 2026</p>
 
@@ -88,10 +103,14 @@
     <h2>10. Contact</h2>
     <p>Privacy requests can be directed to the project maintainers through official support channels.</p>
   </main>
+
   <footer class="footer">
     <div class="container footer-inner">
       <p class="footer-copy">&copy; 2026 KALYRA</p>
     </div>
   </footer>
+
+  <script src="/config.js"></script>
+  <script src="/main.js"></script>
 </body>
 </html>

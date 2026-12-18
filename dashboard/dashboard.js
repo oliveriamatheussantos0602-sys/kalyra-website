@@ -111,18 +111,37 @@
   let current = null;
   let forceSecurityRefresh = false;
 
+  function setSide(open) {
+    const side = $('side'), bd = $('side-backdrop'), btn = $('side-open');
+    if (!side) return;
+    side.classList.toggle('is-open', open);
+    bd.hidden = !open;
+    btn.setAttribute('aria-expanded', String(open));
+  }
+  const TAB_GROUPS = [
+    ['General', ['Overview', 'Analytics', 'Settings']],
+    ['Operations', ['Tickets', 'Moderation', 'Security']],
+    ['Data', ['Backups', 'Audit', 'Architect']],
+  ];
   function renderTabs(active) {
     const bar = $('tabs');
     clear(bar);
-    const visibleTabs = canUseArchitect ? [...TABS, 'Architect'] : TABS;
-    visibleTabs.forEach((t) => {
-      const b = el('button', { class: 'tab' + (t === active ? ' active' : ''), type: 'button', role: 'tab', 'aria-selected': String(t === active), text: t });
-      b.addEventListener('click', () => openTab(t));
-      bar.append(b);
+    TAB_GROUPS.forEach(([label, names]) => {
+      const list = names.filter((t) => t !== 'Architect' || canUseArchitect);
+      if (!list.length) return;
+      bar.append(el('p', { class: 'side-label', text: label }));
+      list.forEach((t) => {
+        const b = el('button', { class: 'tab' + (t === active ? ' active' : ''), type: 'button', role: 'tab', 'aria-selected': String(t === active), text: t });
+        b.addEventListener('click', () => openTab(t));
+        bar.append(b);
+      });
     });
+    const title = $('tab-title');
+    if (title) title.textContent = active;
   }
 
   async function openTab(tab) {
+    setSide(false);
     renderTabs(tab);
     const box = $('guild-cards');
     clear(box);
@@ -358,7 +377,10 @@
     }
   }
 
-  $('back').addEventListener('click', () => { notice(''); show('guilds'); });
+  $('side-open').addEventListener('click', () => setSide(true));
+  $('side-backdrop').addEventListener('click', () => setSide(false));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setSide(false); });
+  $('back').addEventListener('click', () => { setSide(false); notice(''); show('guilds'); });
   $('logout').addEventListener('click', async () => {
     try { await api('/auth/logout', { method: 'POST' }); } catch { /* ignore */ }
     location.reload();

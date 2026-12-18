@@ -5,15 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Page not found — KALYRA</title>
   <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#0a0a0b" />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="logo">
+        <span class="logo-mark">K</span>
+        <span class="logo-text">KALYRA</span>
+      </a>
+      <nav class="nav" id="site-nav">
+        <a href="/">Home</a>
+        <a href="/dashboard/">Dashboard</a>
+      </nav>
+      <div class="header-actions"></div>
+    </div>
+  </header>
   <main class="container dash" id="main">
+    <p class="eyebrow">Error 404</p>
     <h1>Page not found</h1>
     <p class="section-lead">The page you are looking for does not exist or was moved.</p>
-    <a class="btn btn-primary" href="/">Back to home</a>
-    <a class="btn btn-ghost" href="/dashboard/">Dashboard</a>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="/">Back to home</a>
+      <a class="btn btn-ghost" href="/dashboard/">Dashboard</a>
+    </div>
   </main>
 </body>
 </html>

@@ -7,12 +7,16 @@
 
 /styles.css
   Cache-Control: public, max-age=3600
+
 /config.js
+  Cache-Control: no-cache
+
+/main.js
   Cache-Control: no-cache
 
 /dashboard/*
   Cache-Control: no-cache
   X-Robots-Tag: noindex
 
-/main.js
-  Cache-Control: no-cache
+/assets/*
+  Cache-Control: public, max-age=86400
