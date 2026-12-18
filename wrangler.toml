@@ -1,3 +1,6 @@
 name = "kalyra"
 compatibility_date = "2026-12-17"
 pages_build_output_dir = "."
+
+[vars]
+KALYRA_API_ORIGIN = "https://kalyra-api.injectcloud.space"
